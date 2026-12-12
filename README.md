@@ -34,7 +34,8 @@ CS student at UMT, building real-world projects in Machine Learning, Generative 
 - [Machine Learning Projects](https://github.com/malikumair-ai/Machine-Learning-Projects)
 - [Generative AI Projects](https://github.com/malikumair-ai/Genrative_AI-Projects)
 - [SQL Data Analysis](https://github.com/malikumair-ai/SQL_Data_Analysis_Projects)
-- [AI Research Papers](https://github.com/malikumair-ai/AI_Research_Papers)
+- [FastAPI & SQLAlchemy Projects](https://github.com/malikumair-ai/Python-FastAPI-SQLAlchemy-Projects)
+- [Python & SQLAlchemy](https://github.com/malikumair-ai/Python---SQLALchemy)
 - [Certificates](https://github.com/malikumair-ai/Certificates)
 
 ## 📫 Connect
